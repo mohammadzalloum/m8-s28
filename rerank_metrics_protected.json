@@ -1,0 +1,27 @@
+{
+  "num_queries": 60,
+  "settings": {
+    "k_in": 50,
+    "k_out": 5,
+    "alpha": 0.5,
+    "protected_hybrid_top_n": 4
+  },
+  "hybrid_baseline": {
+    "recall@5": 0.8333333333333334,
+    "mrr": 0.6683333333333333,
+    "avg_latency_ms": 16.935265116383864
+  },
+  "hybrid_plus_protected_rerank": {
+    "recall@5": 0.8333333333333334,
+    "mrr": 0.6683333333333333,
+    "avg_stage1_hybrid_ms": 17.30730186573055,
+    "avg_resolve_ms": 100.56637914991977,
+    "avg_stage2_cross_encoder_ms": 218.3806054676097,
+    "avg_total_latency_ms": 336.25428648326005
+  },
+  "delta": {
+    "recall@5": 0.0,
+    "mrr": 0.0,
+    "latency_ms": 319.3190213668762
+  }
+}
