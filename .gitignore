@@ -8,3 +8,6 @@ venv/
 .DS_Store
 models/
 .cache/
+rerank_per_query_results.jsonl
+rerank_per_query_results_protected.jsonl
+setup.sh
